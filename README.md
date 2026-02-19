@@ -1,40 +1,39 @@
-# 👋 Hi, I'm Majd Tarbin
+# Hi, I'm Majd
 
-🌐 [Portfolio](https://majdtarbin.com) • 📌 [LinkedIn](https://linkedin.com/in/majdtarbin) • 💌 [majd.tarbin@outlook.com](mailto:majd.tarbin@outlook.com)
+[Portfolio](https://majdtarbin.com) • [LinkedIn](https://linkedin.com/in/majdtarbin) • [majd.tarbin@outlook.com](mailto:majd.tarbin@outlook.com)
 
-## About Me
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=majicmaj&theme=blueberry&show_icons=true&hide_border=true&count_private=true"/>
+**Staff Software Engineer** specializing in interaction-heavy web systems, frontend platforms, and thoughtful developer tools.
+I turn complex workflows into fast, intuitive experiences, and explore ideas through small full-stack apps around cognition, learning, and playful software.
 
-Full-Stack Engineer with over half a decade of experience building web applications. Passionate about modern web technologies and clean architecture, Currently focused on:
-- Scalable full-stack systems
-- Developer experience optimization
-- Technical mentoring
+**Focus areas**
 
-**Personal Projects:**
-- [ASH UI](https://github.com/majicmaj/awesome-selfhosted-ui) - Discover and browse Awesome Self Hosted Apps
-[![GitHub stars](https://img.shields.io/github/stars/majicmaj/awesome-selfhosted-ui?style=social)](https://github.com/majicmaj/awesome-selfhosted-ui/stargazers)
+* Interactive & realtime UI systems
+* Tools for thinking & learning
+* AI & developer UX
+* Reusable frontend platforms & performance
 
-- [Aloha](https://github.com/majicmaj/aloha) - Self-hosted chat UI for Ollama
-[![GitHub stars](https://img.shields.io/github/stars/majicmaj/aloha?style=social)](https://github.com/majicmaj/aloha/stargazers)
+| Most Starred | Featured |
+|---|---|
+| **🗂 ASH UI — Awesome Self-Hosted UI** [![GitHub stars](https://img.shields.io/github/stars/majicmaj/awesome-selfhosted-ui?style=social)](https://github.com/majicmaj/awesome-selfhosted-ui/stargazers)<br/>Discover and browse the Awesome-Selfhosted ecosystem through a clean interface.<br/>https://github.com/majicmaj/awesome-selfhosted-ui | **🎨 Rassam — Digital Painting Platform**<br/>Canvas-based drawing tool inspired by Procreate, exploring creative interaction and brush dynamics.<br/>https://rassam.netlify.app<br/>https://github.com/majicmaj/rassam |
+| **🧠 Neuronauts — Semantic Word Game** [![GitHub stars](https://img.shields.io/github/stars/majicmaj/neuronauts?style=social)](https://github.com/majicmaj/neuronauts/stargazers)<br/>Realtime word similarity game exploring meaning through interaction. Full-stack (client + API).<br/>https://github.com/majicmaj/neuronauts<br/>https://github.com/majicmaj/neuronauts-be | **📖 Journey — Reflection & Tracking**<br/>Structured habit tracking / personal productivity tool.<br/>https://github.com/majicmaj/journey |
+| **🌺 Aloha — Self-hosted LLM Chat UI** [![GitHub stars](https://img.shields.io/github/stars/majicmaj/aloha?style=social)](https://github.com/majicmaj/aloha/stargazers)<br/>Local-first chat interface for Ollama with focus on usability and control.<br/>https://github.com/majicmaj/aloha | **🎮 Interactive Experiments**<br/>Realtime and game-like systems exploring state & interaction.<br/>https://pokestay.netlify.app/<br/>https://github.com/majicmaj/lol-clicker<br/>https://github.com/majicmaj/ws-lol-clicker |
 
-- [Neuronauts](https://github.com/majicmaj/neuronauts) - Semantic word game inspired by Semantle
-[![GitHub stars](https://img.shields.io/github/stars/majicmaj/neuronauts?style=social)](https://github.com/majicmaj/neuronauts/stargazers)
 
-- [Vibe AI](https://Vibeai.netlify.app) - AI-powered playlist generator
-- [Rassam](https://Rassam.netlify.app) - Digital painting platform inspired by ProCreate
-- [Skyguide](https://www.Skyguide.me) - Weather forecasting app
+## Tech
 
-## Technologies
+**Frontend & Interaction**
+React · TypeScript · Canvas · visualization · realtime UI
 
-- **Frontend:** React, Solid  
-- **Backend:** Node.js, Django, Express  
-- **Databases:** PostgreSQL, MongoDB, SQL
-- **Cloud**: AWS, Azure, GCP  
-- **DevOps:** Docker
+**Backend & Data**
+Node.js · APIs · WebSockets · PostgreSQL · MongoDB
 
-![majicmaj's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=majicmaj&theme=blueberry&show_icons=true&hide_border=true&layout=compact)
+**Platform & Performance**
+design systems · virtualization · data patterns · profiling
 
-## Contact
-Always open to discussing tech, projects, or collaborations. Let's connect via:
+---
 
-[Email](mailto:majd.tarbin@outlook.com) • [LinkedIn](https://linkedin.com/in/majdtarbin) • [Portfolio](https://majdtarbin.com/)
+## Connect
+
+[Portfolio](https://majdtarbin.com) • [LinkedIn](https://linkedin.com/in/majdtarbin) • [Email](mailto:majd.tarbin@outlook.com)
+
+> *I like building software that invites curiosity.*
