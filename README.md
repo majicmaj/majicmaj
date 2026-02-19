@@ -30,8 +30,6 @@ Node.js · APIs · WebSockets · PostgreSQL · MongoDB
 **Platform & Performance**
 design systems · virtualization · data patterns · profiling
 
----
-
 ## Connect
 
 [Portfolio](https://majdtarbin.com) • [LinkedIn](https://linkedin.com/in/majdtarbin) • [Email](mailto:majd.tarbin@outlook.com)
